@@ -6,7 +6,7 @@ This is the official code for our CVPR 2022 paper "**Set-Supervised Action Learn
 
 # Dataset
 
-- Please create a `dataset` folder and download datasets from this shared [folder](https://drive.google.com/drive/folders/1iutcvduxaPINL-liOR_QsxbtgwE-zMXV?usp=sharing).
+- Please create a `dataset` folder and download datasets from this shared [folder](https://drive.google.com/drive/folders/1JWyVMj2glsXlxZA7vBVALdewQZPpGgyc?usp=sharing).
 
 - The features for Breakfast are stored in `Breakfast features` folder. Please download and rename it as `dataset/Breakfast/features`.
 
